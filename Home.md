@@ -1,6 +1,7 @@
-# pacman Game!
+# Pacman Game!
 
 ## Game requirements
+> Defeat all ghosts or eat all orbs to win!
 
 * Rayan Hamour
 * Araoluwa Olatunji
