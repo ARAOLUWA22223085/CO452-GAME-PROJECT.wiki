@@ -21,17 +21,18 @@ A game in which the user will be able to play a classic game of pacman
 
 ## Proposed development
 * IDE - VSC
-* Programming language - Python
+* Programming language(s) - JavaScript and HTML
 * Game engine - VSC
 ***
 
-# Crab Game Start
+# Game Start
 
-Insert picture of cool game here
+![pacman1](https://user-images.githubusercontent.com/114756077/209028917-c4b39dcd-8002-46c4-87f9-ca6cec6567a6.png)
+
 
 ***
-#Crab Game End
+# Game End
 
-Insert picture of cool game here
+![pacman3](https://user-images.githubusercontent.com/114756077/209028936-eda1e83c-3278-4e06-ac7f-3b3b5baa6414.png)
 
 ***
