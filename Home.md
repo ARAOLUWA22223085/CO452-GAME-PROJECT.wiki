@@ -38,7 +38,7 @@ small white circles are the orbs
 >eating all the orbs will constitue a victory and will result in the game ending reagrdless of the state / number of ghosts left on the screen
 
 and the big white circles are the powerups
->the powerups give the pacman player and effect of being able to eat the ghosts by marking them as scared, which is indicated by a chage in colour to blue
+>the powerups give the pacman player and effect of being able to eat the ghosts by marking them as scared, which is indicated by a change in colour to blue
 
 ***
 # Game End
